@@ -1,14 +1,14 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "YourBotUsername",
+    "username": "abuiuy",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "your.server.ip",
-    "port": 25565,
-    "version": "",
+    "ip": "tuyul569.aternos.me",
+    "port": 15160,
+    "version": "1.17.1",
     "try-creative": false
   },
   "position": {
